@@ -9,9 +9,15 @@
     <script src="https://cdn.tailwindcss.com"></script>
 
     <!-- Google Fonts for Royal Marathi Devanagari Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+   <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Amita&family=Arya:wght@400;700&family=Inknut+Antiqua:wght@300;400;500;600;900&display=swap" rel="stylesheet">   <script>
+-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=swap" rel="stylesheet">
+    <script>
+
         tailwind.config = {
             theme: {
                 extend: {
@@ -168,7 +174,7 @@
 <!-- इथे तुमच्या MP3 गाण्याचा पाथ द्या (उदा. "wedding-music.mp3" किंवा "audio/song.mp3") -->
 <!-- ===================================================================== -->
 <audio id="bgMusic" loop preload="auto">
-    <source id="bgMusicSource" src="wedding-music.mp3" type="audio/mpeg">
+    <source id="bgMusicSource" src="wedding-music1.mp3" type="audio/mpeg">
 </audio>
 
 <!-- Background Ambient Floating Rose & Marigold Petals Canvas -->
@@ -221,9 +227,9 @@
 <!-- ===================================================================== -->
 <div id="floatingControls" class="fixed bottom-4 right-4 z-40 flex flex-col gap-2.5 opacity-0 pointer-events-none transition-opacity duration-1000">
     <!-- Auto Slow-Mo Scroll Button -->
-    <button id="autoScrollBtn" title="हळुवार स्क्रोल (Slow-Mo)" class="flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-royal-maroon/90 backdrop-blur-md border border-royal-gold text-royal-goldLight text-xs shadow-xl hover:bg-royal-crimson transition-all cursor-pointer">
+    <button id="autoScrollBtn" title="स्क्रोल (Slow-Mo)" class="flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-royal-maroon/90 backdrop-blur-md border border-royal-gold text-royal-goldLight text-xs shadow-xl hover:bg-royal-crimson transition-all cursor-pointer">
         <span id="autoScrollIcon" class="text-base">⏬</span>
-        <span id="autoScrollLabel" class="font-medium">हळुवार स्क्रोल</span>
+        <span id="autoScrollLabel" class="font-medium">स्क्रोल</span>
     </button>
 
     <!-- Background Music Toggle Button -->
@@ -477,7 +483,7 @@
                     </div>
                     <div>
                         <p class="text-xs text-royal-crimson font-semibold tracking-wide">मुहूर्त</p>
-                        <p class="font-rozha text-xl text-royal-deep">दुपारी १२:३४ वाजता</p>
+                        <p class="font-rozha text-xl text-royal-deep">दुपारी, १२:३४ वाजता</p>
                     </div>
                 </div>
 
@@ -506,7 +512,7 @@
 
             <!-- Google Maps Location Button -->
             <div class="mt-6">
-                <a href="https://maps.google.com/?q=Pawar+Mangalam+Kamargaon+Washim" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-royal-maroon via-royal-crimson to-royal-maroon border border-royal-gold/70 text-royal-goldLight text-sm font-medium shadow-md hover:brightness-110 active:scale-95 transition-all">
+                <a href="https://maps.app.goo.gl/umfDtnuBiULtFM658" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-royal-maroon via-royal-crimson to-royal-maroon border border-royal-gold/70 text-royal-goldLight text-sm font-medium shadow-md hover:brightness-110 active:scale-95 transition-all">
                     <span>🗺️</span>
                     <span>लोकेशन पहा (Google Maps)</span>
                 </a>
@@ -571,7 +577,7 @@
      * सर्व्हरवर अपलोड करण्यापूर्वी खालील दोन पाथ तुमच्या फोल्डरप्रमाणे बदला:
      */
     const COUPLE_PHOTO_PATH = "couple.jpeg";         // उदा. "couple.jpg" किंवा "assets/couple.jpg"
-    const WEDDING_MUSIC_PATH = "wedding-music.mp3"; // उदा. "wedding-music.mp3" किंवा "assets/song.mp3"
+    const WEDDING_MUSIC_PATH = "wedding-music1.mp3"; // उदा. "wedding-music.mp3" किंवा "assets/song.mp3"
 
     // Apply configured paths to DOM elements automatically
     const coupleImgEl = document.getElementById('coupleImg');
